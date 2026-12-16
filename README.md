@@ -1,3 +1,4 @@
+ HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -56,3 +57,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# MicroPro
+A modern Laravel-based Invoice and Receipt Management System for managing customers, grouping customer records, generating professional invoices and receipts, tracking payments, monitoring outstanding balances, and searching previously issued financial documents. Built with Tailwind CSS and MySQL.
+ fe101ef333df00218c8b194cd62fb0e6ebbb1801
